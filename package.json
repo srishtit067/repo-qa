@@ -1,0 +1,26 @@
+{
+  "name": "repo-qa",
+  "version": "1.0.0",
+  "description": "RAG assistant that answers questions about any Github repo , citing exact files and lines",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/srishtit067/repo-qa.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/srishtit067/repo-qa/issues"
+  },
+  "homepage": "https://github.com/srishtit067/repo-qa#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  }
+}
